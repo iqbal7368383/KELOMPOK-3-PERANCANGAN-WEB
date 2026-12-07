@@ -1,0 +1,400 @@
+:root {
+    --bg-main: #F3F1EB;
+    --bg-pulau: #E8E1D3;
+    --card-belajar: #EAE1C8;
+    --blue-heading: #1F4799;
+    --blue-footer: #1B4298;
+    --brand-terracotta: #B85233;
+    --text-title: #2B2A27;
+    --text-body: #5E5B54;
+    --text-eyebrow: #8E897F;
+    --border-line: #E0DDD3;
+}
+
+.brand-logo {
+    height: 30px;       /* ukuran kecil dan proporsional di navbar */
+    width: auto;        /* lebar otomatis menyesuaikan agar logo tidak gepeng */
+    max-width: 150px;   /* batas aman agar tidak terlalu lebar */
+    object-fit: contain;
+    display: block;
+    mix-blend-mode: multiply; /* menyatukan latar putih dengan latar krem navbar */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-title);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.img-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: #DCD4C1;
+    border: 1.5px dashed #B5AC98;
+    color: #6E6758;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 16px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--bg-main);
+    border-bottom: 2px solid #8C583A; /* cokelat hangat & jelas */
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--brand-terracotta);
+}
+
+.brand-dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 4px solid var(--brand-terracotta);
+    display: inline-block;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--blue-heading);
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+/* Hero */
+.hero-section {
+    background-color: var(--bg-main);
+    padding: 64px 0 72px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 48px;
+}
+
+.hero-content h1 {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--blue-heading);
+    line-height: 1.25;
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 0.95rem;
+    color: var(--text-body);
+    max-width: 460px;
+}
+
+.hero-image {
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Lima Pulau */
+.pulau-section {
+    background-color: var(--bg-pulau);
+    padding: 64px 0 72px;
+    border-top: 1px solid var(--border-line);
+    border-bottom: 1px solid var(--border-line);
+}
+
+.section-heading {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--blue-heading);
+    margin-bottom: 32px;
+}
+
+.pulau-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.pulau-card {
+    text-align: center;
+}
+
+.pulau-thumb {
+    border-radius: 10px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 14px;
+}
+
+.pulau-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.pulau-card h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-title);
+    margin-bottom: 4px;
+}
+
+.pulau-card p {
+    font-size: 0.78rem;
+    color: var(--text-body);
+    line-height: 1.4;
+}
+
+/* Tentang PancaNusa */
+.tentang-section {
+    background-color: var(--bg-main);
+    padding: 76px 0;
+}
+
+.tentang-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 56px;
+}
+
+.eyebrow {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--text-eyebrow);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.tentang-content h2 {
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--blue-heading);
+    line-height: 1.3;
+    margin-bottom: 16px;
+}
+
+.tentang-content p {
+    font-size: 0.95rem;
+    color: var(--text-body);
+    max-width: 480px;
+}
+
+.tentang-image {
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tentang-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Mulai Belajar Budaya */
+.belajar-section {
+    background-color: var(--bg-main);
+    padding: 24px 0 84px;
+}
+
+.belajar-header {
+    margin-bottom: 36px;
+}
+
+.belajar-header h2 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--blue-heading);
+    margin-bottom: 6px;
+}
+
+.belajar-header .subtitle {
+    font-size: 0.95rem;
+    color: var(--text-body);
+}
+
+.belajar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.belajar-card {
+    background-color: var(--card-belajar);
+    border-radius: 12px;
+    padding: 20px 20px 28px;
+    text-align: center;
+}
+
+.belajar-thumb {
+    border-radius: 8px;
+    overflow: hidden;
+    aspect-ratio: 16 / 10;
+    margin-bottom: 18px;
+}
+
+.belajar-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.belajar-card h3 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-title);
+    margin-bottom: 10px;
+}
+
+.belajar-card p {
+    font-size: 0.85rem;
+    color: var(--text-body);
+    line-height: 1.55;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--blue-footer);
+    color: #FFFFFF;
+    padding: 56px 0 32px;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-brand h3 {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 6px;
+}
+
+.footer-brand p {
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.footer-col h4 {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 0.88rem;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-divider {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    margin-bottom: 24px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.footer-legal a:hover {
+    text-decoration: underline;
+}
+
+/* Responsif Tablet & HP */
+@media (max-width: 900px) {
+    .hero-grid,
+    .tentang-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .pulau-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .belajar-grid,
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .pulau-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
