@@ -1,6 +1,7 @@
 :root {
     --bg-main: #F3F1EB;
-    --bg-pulau: #E8E1D3;
+    --bg-pulau: #F0E4BF;
+    --card-pulau: #F6EBD0;
     --card-belajar: #EAE1C8;
     --blue-heading: #1F4799;
     --blue-footer: #1B4298;
@@ -9,6 +10,15 @@
     --text-body: #5E5B54;
     --text-eyebrow: #8E897F;
     --border-line: #E0DDD3;
+    --border-pulau-card: #DFD0A3;
+}
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 .brand-logo {
@@ -18,12 +28,6 @@
     object-fit: contain;
     display: block;
     mix-blend-mode: multiply; /* menyatukan latar putih dengan latar krem navbar */
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
 }
 
 body {
@@ -165,6 +169,10 @@ a {
 }
 
 .pulau-card {
+    background-color: var(--card-pulau);
+    border: 1px solid var(--border-pulau-card);
+    border-radius: 12px;
+    padding: 14px;
     text-align: center;
 }
 

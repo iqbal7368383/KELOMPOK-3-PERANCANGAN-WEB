@@ -2,151 +2,20 @@
   --pn-bg-cream: #f4efe2;
   --pn-bg-paper: #faf7ef;
   --pn-bg-soft: #efe9d8;
+  --pn-philo-bg: #dce5f0;
+  --pn-heritage-bg: #f7f3e9;
   --pn-navy: #163269;
   --pn-navy-dark: #10254f;
+  --pn-gold: #b88b32;
   --pn-ink: #1e2430;
   --pn-muted: #555e70;
   --pn-border: #dfd7c5;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-}
-
-/* Navigasi Pulau Selanjutnya */
-.pn-next-island {
-  padding: 28px 0 36px;
-  background-color: var(--pn-bg-cream);
-}
-
-.pn-next-label {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--pn-navy);
-  margin: 0 0 12px;
-}
-
-.pn-island-row {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.pn-island-btn {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 16px;
-  border-radius: 8px;
-  background-color: #1f4799;
-  color: #ffffff;
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 600;
-  border: 1px solid #1f4799;
-  transition: background-color 0.2s ease, transform 0.15s ease;
-}
-
-.pn-island-btn:hover {
-  background-color: #153578;
-  transform: translateY(-1px);
-}
-
-.pn-island-btn.active {
-  background-color: #10254f;
-  border-color: #10254f;
-  box-shadow: inset 0 -2px 0 #f4d06f;
-}
-
-/* Footer */
-.pn-footer {
-  background-color: #1f4799;
-  color: #e9effc;
-  padding: 40px 0 24px;
-}
-
-.pn-footer-grid {
-  display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr;
-  gap: 32px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-}
-
-.pn-footer-brand h3 {
-  margin: 0 0 4px;
-  font-size: 1.15rem;
-  color: #ffffff;
-}
-
-.pn-footer-tagline {
-  margin: 0 0 12px;
-  font-size: 0.85rem;
-  color: #c5d4f5;
-}
-
-.pn-footer-about {
-  margin: 0;
-  font-size: 0.85rem;
-  line-height: 1.65;
-  color: #dce6fa;
-  max-width: 44ch;
-}
-
-.pn-footer-col h4 {
-  margin: 0 0 12px;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #c5d4f5;
-}
-
-.pn-footer-col ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.pn-footer-col li {
-  margin-bottom: 6px;
-  font-size: 0.86rem;
-}
-
-.pn-footer-col a {
-  color: #e9effc;
-  text-decoration: none;
-}
-
-.pn-footer-col a:hover {
-  text-decoration: underline;
-}
-
-.pn-footer-bottom {
-  padding-top: 16px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px;
-  font-size: 0.78rem;
-  color: #c5d4f5;
-}
-
-@media (max-width: 900px) {
-  .pn-island-row {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 768px) {
-  .pn-island-row {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .pn-footer-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 body {
@@ -192,17 +61,6 @@ img {
   color: var(--pn-navy);
   font-weight: 700;
   font-size: 1.1rem;
-}
-
-.pn-logo-mark {
-  display: inline-grid;
-  place-items: center;
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background-color: var(--pn-navy);
-  color: #ffffff;
-  font-size: 0.85rem;
 }
 
 .pn-nav {
@@ -286,68 +144,101 @@ img {
   color: var(--pn-muted);
 }
 
-/* Cerita dan Identitas */
+/* Cerita dan Identitas (Filosofi) */
 .pn-story {
-  padding: 44px 0;
-  background-color: var(--pn-bg-soft);
+  padding: 52px 0;
+  background-color: var(--pn-bg-paper);
   border-bottom: 1px solid var(--pn-border);
 }
 
 .pn-story-grid {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
-  gap: 32px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 44px;
   align-items: start;
 }
 
 .pn-story-left h2 {
-  margin: 0 0 18px;
-  font-size: clamp(1.5rem, 2.8vw, 2.1rem);
-  line-height: 1.22;
+  margin: 0 0 22px;
+  font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+  line-height: 1.24;
   color: var(--pn-navy);
 }
 
 .pn-philosophy-box {
-  background-color: var(--pn-bg-paper);
-  border: 1px solid var(--pn-border);
-  border-left: 4px solid var(--pn-navy);
-  border-radius: 10px;
-  padding: 16px 18px;
+  background-color: var(--pn-philo-bg);
+  border: 1px solid #c9d5e6;
+  border-left: 6px solid var(--pn-navy);
+  border-radius: 16px;
+  padding: 20px 22px;
 }
 
 .pn-philosophy-label {
-  margin: 0 0 6px;
-  font-size: 0.8rem;
+  margin: 0 0 10px;
+  font-size: 0.85rem;
   font-weight: 700;
   color: var(--pn-navy);
 }
 
 .pn-philosophy-box blockquote {
-  margin: 0 0 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 0 10px;
   font-style: italic;
   font-weight: 600;
-  color: var(--pn-ink);
+  color: var(--pn-navy);
+  line-height: 1.45;
 }
 
+.pn-quote-mark {
+  font-size: 1.75rem;
+  line-height: 0.85;
+  font-style: normal;
+  font-weight: 800;
+  color: var(--pn-navy);
+}
+
+.pn-philosophy-desc,
 .pn-philosophy-box p:last-child {
   margin: 0;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
+  line-height: 1.55;
   color: var(--pn-muted);
 }
 
 .pn-story-right p {
   margin: 0 0 14px;
   color: var(--pn-ink);
+  text-align: justify;
 }
 
-.pn-story-right p:last-child {
+.pn-story-right p:last-child,
+.pn-story-right .pn-story-note {
   margin-bottom: 0;
+  font-size: 0.86rem;
+  color: var(--pn-muted);
+  text-align: left;
 }
 
-/* Ragam Warisan */
+/* Khusus Ragam Warisan yang Terus Hidup — krem sedikit lebih menguning */
 .pn-heritage {
   padding: 48px 0;
-  background-color: var(--pn-bg-cream);
+  background-color: #f0e4bf;
+}
+
+.pn-heritage .pn-card {
+  grid-column: span 2;
+  background-color: #f6ebd0;
+  border: 1px solid #dfd0a3;
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 4px 14px rgba(16, 37, 79, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .pn-heritage h2 {
@@ -357,23 +248,104 @@ img {
 }
 
 .pn-section-sub {
-  margin: 0 0 26px;
+  margin: 0 0 28px;
   color: var(--pn-muted);
 }
 
 .pn-cards-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 22px;
 }
 
-.pn-card {
-  background-color: var(--pn-bg-paper);
+.pn-heritage .pn-card {
+  grid-column: span 2;
+  background-color: var(--pn-heritage-bg);
   border: 1px solid var(--pn-border);
-  border-radius: 12px;
-  overflow: hidden;
+  border-radius: 16px;
+  padding: 18px;
   display: flex;
   flex-direction: column;
+  justify-content: space-between;
+  gap: 14px;
+  box-shadow: 0 4px 14px rgba(16, 37, 79, 0.04);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pn-heritage .pn-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.pn-heritage .pn-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.pn-heritage .pn-card:hover,
+.pn-heritage .pn-card:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(16, 37, 79, 0.08);
+  outline: none;
+}
+
+.pn-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pn-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 20px;
+}
+
+.pn-card-cat {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--pn-gold);
+}
+
+.pn-card-cat .pn-sep {
+  color: #b5afa2;
+  margin: 0 3px;
+}
+
+.pn-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--pn-navy);
+  flex-shrink: 0;
+}
+
+.pn-card-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.pn-card-body h3 {
+  margin: 2px 0 6px;
+  font-size: 1.06rem;
+  color: var(--pn-navy);
+  line-height: 1.35;
+}
+
+.pn-card-body p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--pn-muted);
+  text-align: justify;
+}
+
+.pn-card-img-wrap {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--pn-border);
 }
 
 .pn-card-img-wrap img {
@@ -382,78 +354,51 @@ img {
   object-fit: cover;
 }
 
-.pn-card-body {
-  padding: 16px 18px 20px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
-
-.pn-card-cat {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  color: var(--pn-navy);
-}
-
-.pn-card-body h3 {
-  margin: 6px 0 8px;
-  font-size: 1.08rem;
-  color: var(--pn-ink);
-}
-
-.pn-card-body p {
-  margin: 0 0 16px;
-  font-size: 0.9rem;
-  color: var(--pn-muted);
-  flex: 1;
-}
-
-.pn-btn-detail {
-  align-self: flex-start;
-  background-color: var(--pn-navy);
-  color: #ffffff;
-  border: none;
-  border-radius: 8px;
-  padding: 8px 14px;
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.pn-btn-detail:hover {
-  background-color: var(--pn-navy-dark);
-}
-
-/* Pulau Berikutnya */
+/* Navigasi Pulau Selanjutnya */
 .pn-next-island {
-  padding: 28px 0 36px;
-  background-color: var(--pn-bg-soft);
-  border-top: 1px solid var(--pn-border);
+  padding: 28px 0 40px;
+  background-color: var(--pn-bg-cream);
 }
 
-.pn-island-pills {
+.pn-next-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pn-navy);
+  margin: 0 0 12px;
+}
+
+.pn-island-row {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.pn-island-btn {
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.pn-pill {
+  align-items: center;
+  justify-content: center;
+  padding: 11px 16px;
+  border-radius: 8px;
+  background-color: #1f4799;
+  color: #ffffff;
   text-decoration: none;
   font-size: 0.9rem;
   font-weight: 600;
-  padding: 8px 18px;
-  border-radius: 999px;
-  background-color: var(--pn-bg-paper);
-  color: var(--pn-navy);
-  border: 1px solid var(--pn-border);
+  border: 1px solid #1f4799;
+  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.pn-pill.active,
-.pn-pill:hover {
-  background-color: var(--pn-navy);
-  color: #ffffff;
-  border-color: var(--pn-navy);
+.pn-island-btn:hover {
+  background-color: #153578;
+  transform: translateY(-1px);
+}
+
+.pn-island-btn.active {
+  background-color: #10254f;
+  border-color: #10254f;
+  box-shadow: inset 0 -2px 0 #f4d06f;
 }
 
 /* Modal */
@@ -475,7 +420,7 @@ img {
 .pn-modal-card {
   position: relative;
   width: min(460px, 100%);
-  background: var(--pn-bg-paper);
+  background: var(--pn-heritage-bg);
   border-radius: 14px;
   padding: 24px;
   border: 1px solid var(--pn-border);
@@ -505,42 +450,45 @@ img {
 
 /* Footer */
 .pn-footer {
-  background-color: var(--pn-navy);
-  color: #e6ecf8;
+  background-color: #1f4799;
+  color: #e9effc;
   padding: 40px 0 24px;
 }
 
 .pn-footer-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 28px;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 32px;
   padding-bottom: 24px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .pn-footer-brand h3 {
   margin: 0 0 4px;
+  font-size: 1.15rem;
   color: #ffffff;
 }
 
 .pn-footer-tagline {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-size: 0.85rem;
-  color: #b7c7e8;
+  color: #c5d4f5;
 }
 
 .pn-footer-about {
   margin: 0;
-  font-size: 0.86rem;
-  color: #d6e0f5;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: #dce6fa;
   max-width: 44ch;
 }
 
 .pn-footer-col h4 {
   margin: 0 0 12px;
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   letter-spacing: 0.08em;
-  color: #b7c7e8;
+  text-transform: uppercase;
+  color: #c5d4f5;
 }
 
 .pn-footer-col ul {
@@ -551,11 +499,11 @@ img {
 
 .pn-footer-col li {
   margin-bottom: 6px;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 
 .pn-footer-col a {
-  color: #e6ecf8;
+  color: #e9effc;
   text-decoration: none;
 }
 
@@ -569,13 +517,23 @@ img {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 12px;
-  font-size: 0.8rem;
-  color: #b7c7e8;
+  font-size: 0.78rem;
+  color: #c5d4f5;
 }
 
 @media (max-width: 900px) {
   .pn-cards-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pn-heritage .pn-card,
+  .pn-heritage .pn-card:nth-child(4),
+  .pn-heritage .pn-card:nth-child(5) {
+    grid-column: span 1;
+  }
+
+  .pn-island-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
@@ -585,5 +543,9 @@ img {
   .pn-cards-grid,
   .pn-footer-grid {
     grid-template-columns: 1fr;
+  }
+
+  .pn-island-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
