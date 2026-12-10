@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PancaNusa — Bantuan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="bantuan.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <header class="navbar">
+    <div class="wadah">
+      <a href="../BERANDA/beranda.html" class="logo">
+        <img src="img/Logo.png" alt="Logo PancaNusa">
+      </a>
+      <nav class="menu">
+        <a href="../BERANDA/beranda.html">Beranda</a>
+        <a href="../BERANDA/beranda.html#lima-pulau">Jelajahi budaya</a>
+        <a href="bantuan.html" class="aktif">Bantuan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- hero & cara memakai -->
+    <section class="hero-bantuan">
+      <div class="wadah">
+        <p class="label">Pusat Bantuan</p>
+        <h1>Ada yang bisa kami bantu?</h1>
+        <p class="isi">Bingung cara memakai PancaNusa, menemukan kesalahan, atau punya ide? Mulai dari sini.</p>
+
+        <h2>Cara memakai PancaNusa</h2>
+        <div class="grid-langkah">
+          <div class="kartu-langkah">
+            <span class="nomor">01</span>
+            <h3>Pilih pulau</h3>
+            <p>Pilih pulau dari peta atau daftar di Beranda.</p>
+          </div>
+          <div class="kartu-langkah">
+            <span class="nomor">02</span>
+            <h3>Baca cerita budayanya</h3>
+            <p>Kenali lima pilar: Rumah Adat, Pakaian Adat, Makanan Khas, Tarian &amp; Festival, dan Sejarah.</p>
+          </div>
+          <div class="kartu-langkah">
+            <span class="nomor">03</span>
+            <h3>Bagikan masukan</h3>
+            <p>Bagikan masukan atau ceritamu lewat form di bawah.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- faq -->
+    <section class="faq">
+      <div class="wadah grid-faq">
+        <div>
+          <p class="label">06 Pertanyaan</p>
+          <h2>Pertanyaan yang sering muncul</h2>
+          <p class="sub">Pilih pertanyaan untuk melihat jawabannya.</p>
+        </div>
+
+        <div class="daftar-faq">
+          <div class="item-faq">
+            <button class="tanya" type="button">
+              <span>Apa itu PancaNusa dan siapa yang membuatnya?</span>
+              <span class="ikon">+</span>
+            </button>
+            <p class="jawab">PancaNusa adalah atlas digital kebudayaan Indonesia yang dirancang oleh tim mahasiswa Teknik Informatika untuk merangkum warisan budaya lima pulau besar Nusantara.</p>
+          </div>
+
+          <div class="item-faq">
+            <button class="tanya" type="button">
+              <span>Dari mana sumber informasi budaya di sini?</span>
+              <span class="ikon">+</span>
+            </button>
+            <p class="jawab">Informasi dirangkum dari berbagai referensi budaya Nusantara, catatan warisan budaya takbenda, serta literatur pendidikan.</p>
+          </div>
+
+          <div class="item-faq">
+            <button class="tanya" type="button">
+              <span>Kenapa baru lima pulau besar yang ada?</span>
+              <span class="ikon">+</span>
+            </button>
+            <p class="jawab">Sesuai nama PancaNusa, tahap awal berfokus pada lima pulau utama (Sumatra, Jawa, Kalimantan, Sulawesi, dan Papua) sebelum diperluas ke wilayah kepulauan lainnya.</p>
+          </div>
+
+          <div class="item-faq">
+            <button class="tanya" type="button">
+              <span>Bolehkah konten dipakai untuk tugas sekolah atau kuliah?</span>
+              <span class="ikon">+</span>
+            </button>
+            <p class="jawab">Boleh. Seluruh ringkasan informasi budaya di PancaNusa dapat digunakan sebagai referensi belajar dengan mencantumkan sumber.</p>
+          </div>
+
+          <div class="item-faq">
+            <button class="tanya" type="button">
+              <span>Bagaimana kalau ada informasi yang keliru?</span>
+              <span class="ikon">+</span>
+            </button>
+            <p class="jawab">Kamu bisa melaporkannya melalui formulir Kirim masukan di bawah dengan memilih jenis masukan perbaikan informasi.</p>
+          </div>
+
+          <div class="item-faq">
+            <button class="tanya" type="button">
+              <span>Bisakah saya mengirim foto atau cerita dari daerah saya?</span>
+              <span class="ikon">+</span>
+            </button>
+            <p class="jawab">Tentu saja. Tuliskan cerita atau usulan topik budaya daerahmu pada kolom pesan di formulir masukan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- kirim masukan & info kontak -->
+    <section class="bagian-form">
+      <div class="wadah">
+        <p class="label">Masukan &amp; Cerita</p>
+        <h2>Kirim masukan</h2>
+        <p class="sub">Kami membaca semua masukan. Balasan dikirim jika kamu mencantumkan email.</p>
+
+        <div class="grid-form">
+          <div class="kotak-form">
+            <form id="formMasukan" novalidate>
+              <div class="baris-dua">
+                <div class="grup-input">
+                  <label for="nama">Nama (opsional)</label>
+                  <input type="text" id="nama" placeholder="Nama kamu">
+                </div>
+                <div class="grup-input">
+                  <label for="email">Email (opsional)</label>
+                  <input type="email" id="email" placeholder="nama@contoh.com">
+                </div>
+              </div>
+
+              <div class="grup-input">
+                <label for="jenis">Jenis masukan (wajib)</label>
+                <select id="jenis">
+                  <option value="">Pilih jenis masukan</option>
+                  <option value="Saran konten">Saran konten budaya</option>
+                  <option value="Perbaikan informasi">Perbaikan informasi</option>
+                  <option value="Kendala teknis">Kendala tampilan atau navigasi</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+
+              <div class="grup-input">
+                <label for="topik">Pulau/topik terkait (opsional)</label>
+                <select id="topik">
+                  <option value="">Pilih pulau atau topik</option>
+                  <option value="Sumatra">Sumatra</option>
+                  <option value="Jawa">Jawa</option>
+                  <option value="Kalimantan">Kalimantan</option>
+                  <option value="Sulawesi">Sulawesi</option>
+                  <option value="Papua">Papua</option>
+                  <option value="Umum">Umum / Website PancaNusa</option>
+                </select>
+              </div>
+
+              <div class="grup-input">
+                <label for="pesan">Pesan (wajib)</label>
+                <textarea id="pesan" rows="4" placeholder="Ceritakan masukanmu di sini..."></textarea>
+              </div>
+
+              <button type="submit" class="btn-utama">Kirim masukan</button>
+            </form>
+          </div>
+
+          <aside class="info-kontak">
+            <h3>Info kontak</h3>
+            <div class="item-kontak">
+              <span>Email</span>
+              <p>halo@pancanusa.example</p>
+            </div>
+            <div class="item-kontak">
+              <span>Instagram</span>
+              <p>@pancanusa.id</p>
+            </div>
+            <div class="item-kontak">
+              <span>Jam respons</span>
+              <p>Biasanya dibalas dalam 2 sampai 3 hari kerja.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- banner ajakan -->
+    <section class="banner-penutup">
+      <div class="wadah">
+        <p>Setiap masukan membantu kami merawat cerita budaya Nusantara.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <div class="wadah">
+      <div class="atas">
+        <div>
+          <h3>PancaNusa</h3>
+          <p class="tagline">Jejak Budaya Lima Pulau Nusantara</p>
+        </div>
+        <div>
+          <h4>JELAJAH</h4>
+          <ul>
+            <li><a href="../BERANDA/beranda.html">Beranda</a></li>
+            <li><a href="../BERANDA/beranda.html#lima-pulau">Jelajahi budaya</a></li>
+            <li><a href="bantuan.html">Bantuan</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>TERHUBUNG</h4>
+          <ul>
+            <li>Instagram · @pancanusa.id</li>
+            <li>Email · halo@pancanusa.example</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bawah">
+        <span>© 2026 PancaNusa. Merayakan keberagaman Nusantara.</span>
+        <span>Privasi · Ketentuan penggunaan</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- popup masukan terkirim -->
+  <div class="popup" id="popup-sukses">
+    <div class="isi-popup">
+      <span class="badge badge-sukses">✓ MASUKAN TERKIRIM</span>
+      <h3>Terima kasih! Masukanmu sudah kami terima.</h3>
+      <p>Setiap masukan membantu kami merawat cerita budaya Nusantara.</p>
+      <div class="grup-tombol">
+        <button type="button" class="btn-utama" id="tutup-sukses">Kembali ke bantuan</button>
+        <a href="../BERANDA/beranda.html" class="btn-sekunder">Ke beranda</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- popup periksa isian -->
+  <div class="popup" id="popup-error">
+    <div class="isi-popup">
+      <span class="badge badge-error">! FORMULIR BELUM LENGKAP</span>
+      <h3>Periksa isianmu</h3>
+      <p>Isi Jenis masukan dan Pesan. Jika kamu menyertakan email, pastikan formatnya benar. Isian yang perlu diperbaiki ditandai di formulir.</p>
+      <div class="grup-tombol">
+        <button type="button" class="btn-utama" id="tutup-error">Perbaiki isian</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="bantuan.js"></script>
+</body>
+</html>
