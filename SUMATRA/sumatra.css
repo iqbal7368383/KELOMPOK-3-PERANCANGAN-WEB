@@ -15,6 +15,10 @@
   --abu: #5e5b54;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Plus Jakarta Sans", Arial, sans-serif;
   background: var(--krem);

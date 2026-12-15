@@ -15,11 +15,20 @@
   --abu: #5e5b54;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Plus Jakarta Sans", Arial, sans-serif;
   background: var(--krem);
   color: var(--teks);
   line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
 }
 
 a {
@@ -38,7 +47,7 @@ a {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--merah);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 /* navbar */
@@ -358,7 +367,7 @@ a {
 
 .footer .atas {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr;
+  grid-template-columns: 1.6fr 1.2fr 1fr;
   gap: 32px;
   padding-bottom: 22px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.25);
@@ -474,5 +483,11 @@ a {
   .baris-dua,
   .footer .atas {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .menu {
+    gap: 14px;
   }
 }

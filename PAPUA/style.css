@@ -15,6 +15,10 @@
   --abu: #5e5b54;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Plus Jakarta Sans", Arial, sans-serif;
   background: var(--krem);
@@ -68,13 +72,11 @@ a {
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--biru);
-  padding-bottom: 4px;
 }
 
 .menu a.aktif,
 .menu a:hover {
   color: var(--merah);
-  border-bottom: 2px solid var(--merah);
 }
 
 /* hero */
