@@ -15,6 +15,10 @@
   --abu: #5e5b54;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Plus Jakarta Sans", Arial, sans-serif;
   background: var(--krem);
@@ -54,7 +58,7 @@ a {
 }
 
 .logo img {
-  height: 30px;
+  height: 36px;
   width: auto;
   mix-blend-mode: multiply;
 }
@@ -65,7 +69,7 @@ a {
 }
 
 .menu a {
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--biru);
 }
@@ -105,18 +109,18 @@ a {
 }
 
 .hero .judul-kecil {
-  font-size: 1.3rem;
+  font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.35;
   color: var(--biru);
   margin-bottom: 14px;
-  max-width: 17ch;
+  max-width: 24ch;
 }
 
 .hero .isi {
   color: var(--abu);
   font-size: 0.92rem;
-  max-width: 44ch;
+  max-width: 46ch;
 }
 
 .hero figure img {
@@ -150,7 +154,7 @@ a {
   line-height: 1.2;
   color: var(--biru);
   margin-bottom: 20px;
-  max-width: 14ch;
+  max-width: 18ch;
 }
 
 .filosofi {
@@ -291,13 +295,14 @@ a {
 
 /* pulau lainnya */
 .pulau-lain {
-  padding: 24px 0;
+  padding: 28px 0;
 }
 
 .pulau-lain .kotak {
   background: var(--ungu);
   border-radius: 12px;
   padding: 14px 18px 18px;
+  box-shadow: 0 4px 12px rgba(36, 71, 168, 0.14);
 }
 
 .pulau-lain .label {
@@ -316,7 +321,7 @@ a {
   text-align: center;
   font-size: 0.85rem;
   font-weight: 600;
-  padding: 9px 0;
+  padding: 10px 8px;
   border-radius: 6px;
   transition: background-color 0.15s, transform 0.12s;
 }

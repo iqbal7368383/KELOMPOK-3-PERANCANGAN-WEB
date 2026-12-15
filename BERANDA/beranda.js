@@ -4,4 +4,4 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!navbar) return;
     navbar.classList.toggle("is-scrolled", window.scrollY > 12);
   });
-});
+}); 
